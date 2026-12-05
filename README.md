@@ -26,7 +26,7 @@ I build AI that does real work inside companies and that a person can check befo
 | [**Voice agent with a 3D avatar**](https://github.com/prajwalskandas31-sudo/Custom---Voice-Agents) | Real-time voice agent with a live digital human. LiveKit, Llama 3.3 on Groq, Deepgram, Cartesia. |
 | [**Enterprise AI agent**](https://github.com/prajwalskandas31-sudo/enterprise-ai-agent) | Structured reasoning, human approval before every action, full audit trail. LangGraph, FastAPI, Gemini. |
 | [**Enterprise RAG + Snowflake Cortex**](https://github.com/prajwalskandas31-sudo/enterprise-knowledge-intelligence-rag-poc) | Routes document questions to local RAG and analytics questions to Cortex Analyst. [Try it live](https://prajwalskandas31-sudo.github.io/enterprise-knowledge-intelligence-rag-poc/). |
-| [**AI Engineering course**](https://github.com/prajwalskandas31-sudo/ai-engineering-course) | My free 10-module course: code, notes and a Colab lab for every module. |
+| [**AI Engineering course**](https://github.com/prajwalskandas31-sudo/ai-engineering-course) | Learn with me: 10 modules, each with code, notes and a Colab lab. |
 
 #### Stack
 
@@ -34,7 +34,7 @@ I build AI that does real work inside companies and that a person can check befo
 
 #### Teaching
 
-I teach what I build, for free, on **[Tech with Prajwal](https://www.youtube.com/@TechWithPrajwalAI)**: 10 modules from Introduction to AI to NLP, with [notes on Notion](https://chipped-willow-4a2.notion.site/AI-Engineering-Course-Tech-with-Prajwal-4056f1ed006e819e88c5c3d15d1b2e0c). I also go back to my college, SVIT, to run workshops and judge hackathons.
+Learn with me on **[Tech with Prajwal](https://www.youtube.com/@TechWithPrajwalAI)**: 10 modules from Introduction to AI to NLP, with [notes on Notion](https://chipped-willow-4a2.notion.site/AI-Engineering-Course-Tech-with-Prajwal-4056f1ed006e819e88c5c3d15d1b2e0c). I also go back to my college, SVIT, to run workshops and judge hackathons.
 
 #### Say hello
 
