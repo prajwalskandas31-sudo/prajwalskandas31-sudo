@@ -2,7 +2,7 @@
 
 ### ನಮಸ್ಕಾರ! I'm Prajwal Skanda S, an AI Engineer in Bengaluru.
 
-I build AI that does real work inside companies and that a person can check before it acts: RAG pipelines, multi-agent systems and voice AI. I'm currently building the AI engineering team at **MS Clinical Research**. Before that, I spent nearly two years on enterprise GenAI at **CGI** for US banking and finance clients, which earned 7 awards and recognitions, including the Gold Award.
+I build AI that does real work inside companies and that a person can check before it acts: RAG pipelines, multi-agent systems and voice AI. I'm currently building the AI engineering team at **MS Clinical Research**. Before that, I spent nearly two years on enterprise GenAI at **CGI** for US banking and finance clients, which earned the Gold Award and two Bronze Awards, plus four recognitions.
 
 **🚇 [Ride my portfolio, a Bengaluru metro line with sound](https://prajwalskandas31-sudo.github.io)**
 
